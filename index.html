@@ -10,6 +10,36 @@
     <h1>Hang a gift! Or some random other stuff... 🎁🐧❄️</h1>
     <p id="count" style="text-align: center;">0 messages!</p>
     <p id="hint" style="text-align: center;">Tap the tree where you want to place gift/other random item!</p>
+    <dialog id="writeBox">
+    <form id="form">
+        <h2>Write a message!</h2>
+        <p>Pick a gift:</p>
+        <div id="picker">
+            <label><input type="radio" name="gift" value="assets/gift1.png" checked><img src="assets/gift1.png" alt="Gift 1"></label>
+            <label><input type="radio" name="gift" value="assets/gift2.png"><img src="assets/gift2.png" alt="Gift 2"></label>
+            <label><input type="radio" name="gift" value="assets/gift3.png"><img src="assets/gift3.png" alt="Gift 3"></label>
+            <label><input type="radio" name="gift" value="assets/gift4.png"><img src="assets/gift4.png" alt="Gift 4"></label>
+            <label><input type="radio" name="gift" value="assets/gift5.png"><img src="assets/gift5.png" alt="Gift 5"></label>
+            <label><input type="radio" name="gift" value="assets/gift6.png"><img src="assets/gift6.png" alt="Gift 6"></label>
+            <label><input type="radio" name="gift" value="assets/gift7.png"><img src="assets/gift7.png" alt="Gift 7"></label>
+            <label for="nameInput">Your name</label>
+            <input id="nameInput" type="text" maxlength="30" required>
+ 
+            <label for="messageInput">Your message</label>
+            <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
+            <p class="note">Everyone who visits this page can read your message :p</p>
+ 
+            <button type="submit">Hang gift on tree :D</button>
+            <button type="button" id="formCancel" class="outline">Cancel</button>
+        </div>
+    </form>
+</dialog>
+<dialog id="readBox">
+    <img id="readGift" alt="" width="80">
+    <p id="readMessage"></p>
+    <p id="readName" class="note"></p>
+    <button id="closeButton" class="outline">close</button>
+</dialog>
     <div id="tree">
         <img id="treeImg" src="assets/tree.png" alt="tree">
     </div>
@@ -22,5 +52,8 @@
         Initially the tradition (and celebrating Christmas itself) was met by opposition by Puritans in the United States, but Christmas later became popular around the 1820s. 
         As there started to become shortages of trees (especially in Germany), people started to innovate, with Germans making artificial goose-feather trees in the 1880s, and a manufacturer of toilet bowl brushes using surplus material to make an artificial tree in the 1930s. 
     </p>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
