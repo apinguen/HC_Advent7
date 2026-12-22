@@ -69,3 +69,46 @@ h1, h2 {
 #tree.placing .gift {
     pointer-events: none;
 }
+
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#picker input[type="radio"] {
+    opacity: 0;
+}
+
+#picker img {
+    width: 56px;
+    height: 56px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#picker input:checked + img {
+    border-color: rgb(0, 51, 154);
+    background: #e5eaf3;
+}
+
+textarea, input[type="text"] {
+    border: 3px solid #000000;
+    border-radius: 10px;
+    background-color: #cfddf8;
+    color: black;
+    font-size: 24px;
+    font-family: tommysoft;
+}
+
+textarea {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+label {
+    font-size: 20px;
+}
