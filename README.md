@@ -1,0 +1,1 @@
+A website where you can place (what is basically, close enough) gifts and messages on my tree! Find a place on the tree, select what animal/object/random other thing you want to leave on my tree, and leave your name and a message.
